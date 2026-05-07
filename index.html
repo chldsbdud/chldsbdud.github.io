@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>최윤영 | Frontend Developer & AI Researcher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">YY.</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content fade-in">
+      <p class="hero-greeting">안녕하세요,</p>
+      <h1 class="hero-name">최윤영<span class="accent">입니다</span></h1>
+      <p class="hero-tagline">구현에서 끝나지 않고<br />실험과 검증으로 이어가는 개발자</p>
+      <p class="hero-sub">Frontend Developer · AI Researcher</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">프로젝트 보기</a>
+        <a href="mailto:cyy2532@gmail.com" class="btn-secondary">연락하기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>React, TypeScript 기반 프론트엔드 개발 경험과 함께 ResNet 기반 이미지 분류 모델 설계 및 학습, 멀티모달 모델 실험, 논문 제출 경험을 보유하고 있습니다.</p>
+          <p>기능 구현에서 끝나지 않고 <strong>가설 → 실험 → 검증</strong> 구조로 문제를 정의하고, 데이터와 모델 개선으로 이어가는 방식을 지향합니다. AI 기능이 실제 서비스에서 동작하는 흐름 전체를 함께 고려해왔습니다.</p>
+        </div>
+        <div class="about-info">
+          <div class="info-row"><span class="info-label">학교</span><span>덕성여자대학교 소프트웨어전공</span></div>
+          <div class="info-row"><span class="info-label">졸업예정</span><span>2026년 8월</span></div>
+          <div class="info-row"><span class="info-label">학점</span><span>3.9 / 4.5</span></div>
+          <div class="info-row"><span class="info-label">Email</span><a href="mailto:cyy2532@gmail.com">cyy2532@gmail.com</a></div>
+          <div class="info-row"><span class="info-label">GitHub</span><a href="https://github.com/chldsbdud" target="_blank">@chldsbdud</a></div>
+          <div class="info-row"><span class="info-label">Velog</span><a href="https://velog.io/@chldbsdud" target="_blank">@chldbsdud</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="bg-gray">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <div class="tags">
+            <span class="tag">React</span><span class="tag">TypeScript</span>
+            <span class="tag">JavaScript</span><span class="tag">Next.js</span>
+            <span class="tag">TailwindCSS</span><span class="tag">React Query</span>
+            <span class="tag">styled-components</span><span class="tag">WebView</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Backend & DB</h3>
+          <div class="tags">
+            <span class="tag">Java</span><span class="tag">Spring Boot</span>
+            <span class="tag">MySQL</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>AI / ML</h3>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">PyTorch</span>
+            <span class="tag">YOLO</span><span class="tag">ResNet</span>
+            <span class="tag">EfficientNet</span><span class="tag">OpenCV</span>
+            <span class="tag">CLIP</span><span class="tag">CUDA</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Infra & Tools</h3>
+          <div class="tags">
+            <span class="tag">AWS</span><span class="tag">Vercel</span>
+            <span class="tag">GitHub Actions</span><span class="tag">Figma</span>
+            <span class="tag">JIRA</span><span class="tag">Linear</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="project-list">
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div>
+              <span class="project-org">KUSITMS · 2025.10 ~ 현재</span>
+              <h3>온서베이</h3>
+              <p class="project-desc">앱인토스 기반 설문 응답 모집 및 세그먼트 분석 플랫폼</p>
+            </div>
+            <a href="https://github.com/On-Survey/Frontend" target="_blank" class="project-link">GitHub →</a>
+          </div>
+          <ul class="bullets">
+            <li>섹션 분기 로직 직접 설계, 이전 이동 시 응답 섞임·동시 선택 버그 반복 발견·수정으로 설문 흐름 안정화</li>
+            <li>GA4 이벤트 태깅으로 탐색→참여→완료 구간별 이탈 지점 파악, React Query 캐싱으로 불필요한 API 요청 절감</li>
+            <li>디자인 시스템 전체 교체·기획 변경에 유연하게 대응하며 유지보수성을 고려한 컴포넌트 구조 유지</li>
+          </ul>
+          <div class="tags">
+            <span class="tag accent-tag">TypeScript</span><span class="tag accent-tag">React</span>
+            <span class="tag accent-tag">TailwindCSS</span><span class="tag accent-tag">React Query</span>
+            <span class="tag accent-tag">GA4</span><span class="tag accent-tag">WebView</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div>
+              <span class="project-org">졸업프로젝트 · 2024.09 ~ 2025.06</span>
+              <h3>인사이드 미러 (INSIDE MIRROR)</h3>
+              <p class="project-desc">시선 추적·얼굴 인식·챗봇 비서를 통한 개인 맞춤형 스마트 미러 시스템</p>
+            </div>
+          </div>
+          <ul class="bullets">
+            <li>25명 피실험자, 화면 450개 격자 분할 방식으로 27,536장 직접 수집 — 학습 데이터 품질 확보</li>
+            <li>iTracker 구조 기반 재학습, 3×3 구역별 오차 정량 분석 후 시선 제어 위젯 UI 배치에 직접 반영</li>
+            <li>WebSocket 기반 실시간 좌표 수신, 2초 응시 링 게이지 인터랙션 프론트엔드 구현 — 중간보고 1위</li>
+          </ul>
+          <div class="tags">
+            <span class="tag accent-tag">React</span><span class="tag accent-tag">Spring Boot</span>
+            <span class="tag accent-tag">Python</span><span class="tag accent-tag">WebSocket</span>
+            <span class="tag accent-tag">Llama LLM</span><span class="tag accent-tag">AWS</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div>
+              <span class="project-org">KUSITMS × LG전자 · 2025.08 ~ 2025.10</span>
+              <h3>LG 라이프집 커뮤니티 활성화 프로젝트</h3>
+              <p class="project-desc">CSR 구조 한계 분석 후 Next.js SSR/CSR 하이브리드 구조 직접 제안</p>
+            </div>
+          </div>
+          <ul class="bullets">
+            <li>무한 스크롤의 초기 로딩 부하·SEO 미노출 문제를 분석해 개선 과제로 직접 제안</li>
+            <li>첫 게시글 목록 SSR 렌더링으로 SEO·초기 로딩 개선, 이후 탐색은 CSR로 인터랙션 경험 유지</li>
+          </ul>
+          <div class="tags">
+            <span class="tag accent-tag">TypeScript</span><span class="tag accent-tag">Next.js</span>
+            <span class="tag accent-tag">styled-components</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div>
+              <span class="project-org">멋쟁이사자처럼 · 2025.10 ~ 2025.11</span>
+              <h3>덕성여대 IT미디어공학과 2025 졸업전시회 사이트</h3>
+              <p class="project-desc">전시 환경에서 장시간 안정적으로 구동되는 졸업전시회 공식 웹사이트</p>
+            </div>
+            <a href="https://github.com/2025-RENDERING" target="_blank" class="project-link">GitHub →</a>
+          </div>
+          <ul class="bullets">
+            <li>협찬사 변경을 고려한 배열 기반 무한 롤링 로고 UI 설계·구현</li>
+            <li>CSS transform 기반 애니메이션으로 장시간 실행 환경에서 프레임 드랍 없이 안정적 렌더링</li>
+          </ul>
+          <div class="tags">
+            <span class="tag accent-tag">TypeScript</span><span class="tag accent-tag">React</span>
+            <span class="tag accent-tag">TailwindCSS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section id="research" class="bg-gray">
+    <div class="container">
+      <h2 class="section-title">Research</h2>
+      <div class="research-list">
+
+        <div class="research-card reveal">
+          <div class="research-meta">
+            <span class="research-org">DNA Lab</span>
+            <span class="research-period">2025.12 ~ 2026.02</span>
+            <span class="research-badge">논문 발표</span>
+          </div>
+          <h3>이미지 비율 보정을 위한 딥러닝 기반 아웃페인팅 응용 연구</h3>
+          <p class="research-venue">2026 한국통신학회 동계종합학술발표회</p>
+          <p>QueryOTR의 1:1 비율 제약을 16:9·9:16·4:5로 직접 확장. 모든 종횡비에서 CLIP Similarity·FID 기준 생성 품질과 의미적 일관성 동시 확보.</p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">PyTorch</span>
+            <span class="tag">QueryOTR</span><span class="tag">CLIP</span><span class="tag">CUDA</span>
+          </div>
+        </div>
+
+        <div class="research-card reveal">
+          <div class="research-meta">
+            <span class="research-org">DNA Lab</span>
+            <span class="research-period">2025.10</span>
+            <span class="research-badge">Accepted</span>
+          </div>
+          <h3>YOLOv8s 기반 도로변 시설물 이상 감지 파이프라인</h3>
+          <p class="research-venue">Applied Sciences</p>
+          <p>AIHub 70만 장 데이터 전처리 파이프라인 직접 구축. RTX 3090에서 YOLOv5~v12 총 21회 실험, mAP@0.5 0.995 / Precision 0.993 달성.</p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">YOLO</span>
+            <span class="tag">Linux</span><span class="tag">CUDA</span>
+          </div>
+        </div>
+
+        <div class="research-card reveal">
+          <div class="research-meta">
+            <span class="research-org">DNA Lab</span>
+            <span class="research-period">2025.04 ~ 2025.06</span>
+            <span class="research-badge">논문 발표</span>
+          </div>
+          <h3>키오스크 환경에서 얼굴 인식 기반 자동 언어 선택을 위한 인종 분류 시스템</h3>
+          <p class="research-venue">2025 한국통신학회 하계종합학술발표회</p>
+          <p>EfficientNet-B4 시각 특징과 ArcFace 융합 멀티모달 구조. FairFace 사전학습 후 파인튜닝 2단계 전략으로 단일 모델 대비 최대 16%p 향상, 90% 정확도 달성.</p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">PyTorch</span>
+            <span class="tag">ArcFace</span><span class="tag">EfficientNet-B4</span><span class="tag">CUDA</span>
+          </div>
+        </div>
+
+        <div class="research-card reveal">
+          <div class="research-meta">
+            <span class="research-org">개인 프로젝트</span>
+            <span class="research-period">2024.12</span>
+          </div>
+          <h3>딥러닝 기반 꿀벌 질병 진단 시스템</h3>
+          <p class="research-venue">'딥러닝 플랫폼' 수업 개인 프로젝트</p>
+          <p>Residual Block 위치별 순차 실험 및 하이퍼파라미터 탐색. ResNet-18 대비 5%p 향상된 테스트 정확도 92.26% / F1 Score 0.9212 달성.</p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">ResNet-18</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- AWARDS -->
+  <section id="awards">
+    <div class="container">
+      <h2 class="section-title">Awards</h2>
+      <div class="awards-grid">
+        <div class="award-card reveal">
+          <span class="award-badge">우수상</span>
+          <h3>KUSITMS × LG전자 기업연계프로젝트</h3>
+          <p>프론트엔드 개발 (8인)</p>
+        </div>
+        <div class="award-card reveal">
+          <span class="award-badge">장려상</span>
+          <h3>KICS 2025 아이디어 경진대회</h3>
+          <p>팀 리더 (6인)</p>
+        </div>
+        <div class="award-card reveal">
+          <span class="award-badge">동상</span>
+          <h3>덕성여자대학교 2024 창업 경진대회</h3>
+          <p>서비스 기획 · 개발 (4인)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-gray">
+    <div class="container contact-container">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-intro">함께 만들어갈 서비스가 있다면 언제든지 연락해주세요.</p>
+      <div class="contact-grid">
+        <a href="mailto:cyy2532@gmail.com" class="contact-card">
+          <span class="contact-label">Email</span>
+          <span>cyy2532@gmail.com</span>
+        </a>
+        <a href="https://github.com/chldsbdud" target="_blank" class="contact-card">
+          <span class="contact-label">GitHub</span>
+          <span>github.com/chldsbdud</span>
+        </a>
+        <a href="https://velog.io/@chldbsdud" target="_blank" class="contact-card">
+          <span class="contact-label">Velog</span>
+          <span>velog.io/@chldbsdud</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 최윤영</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
